@@ -112,7 +112,14 @@ This solution evolved iteratively across seven engineering gates, discarding fla
 ```text
 precision-stage-backlash-compliance-mitigation/
 ├── docs/
+│   ├── figures/
+│   │   ├── challenge_mitigation_overview.png
+│   │   ├── 01_baseline_vs_balanced_retrofit.png
+│   │   ├── 02_coarse_fine_handover_gate.png
+│   │   └── 03_wear_service_life_stress_test.png
 │   └── case_study_notes.md
+├── notebooks/
+│   └── precision_stage_simulation.ipynb
 ├── scripts/
 │   ├── 01_baseline_and_balanced_retrofit.py
 │   ├── 02_coarse_fine_handover_gate.py
@@ -154,7 +161,7 @@ The modeling assumptions, dual-stage actuation topology, and limit-cycle suppres
 ---
 ## Author & Acknowledgments
 
-**Abhishek Singh**
+**Abhishek Singh** UIDAI: 9414 9122 9013
 
 Independent Researcher — Rewa, Madhya Pradesh, India
 
