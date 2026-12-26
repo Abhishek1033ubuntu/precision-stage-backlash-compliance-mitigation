@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this simulation suite or case study methodology, please cite it as below."
+title: "Non-Linear Backlash & Compliance Coupling in Multi-Axis Precision Stages"
+authors:
+  - family-names: "Singh"
+    given-names: "Abhishek"
+    orcid: "https://orcid.org/0009-0004-6913-096X"
+version: 1.0.0
+date-released: 2026-12-26
+license: MIT
+repository-code: "https://github.com/Abhishek1033ubuntu/precision-stage-backlash-compliance-mitigation"
+keywords:
+  - multi-axis precision stages
+  - backlash mitigation
+  - compliance coupling
+  - coarse-fine actuation
+  - project-nest
+  - predictive maintenance
