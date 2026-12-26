@@ -95,6 +95,17 @@ This solution evolved iteratively across seven engineering gates, discarding fla
    * *Verified Outcome:* In an Archard-style wear sweep over 250,000 rapid PTP reversals, the 3-stage bare-steel baseline hit `DEGRADED_WARN` at **76,152 cycles** and `REPAIR` at **214,428 cycles**, while both the **1-stage and 2-stage linear + hybrid drives remained well below `DEGRADED_WARN` (>250,000 cycles)**—yielding a **>3.2× service-life extension** within the test envelope.
 
 ---
+## Simulation Figures
+
+### 1. Balanced Retrofit vs. Baseline Steel & Gated `project-nest`
+![Baseline vs Balanced Retrofit](docs/figures/01_baseline_vs_balanced_retrofit.png)
+
+### 2. Coarse–Fine Dual-Stage Actuation (Handover Gate + Anti-Windup)
+![Coarse-Fine Handover Gate](docs/figures/02_coarse_fine_handover_gate.png)
+
+### 3. Mesh Reduction & 250,000-Cycle Service-Lifetime Stress Test
+![Service-Life Wear Stress Test](docs/figures/03_wear_service_life_stress_test.png)
+---
 
 ## Repository Structure
 
