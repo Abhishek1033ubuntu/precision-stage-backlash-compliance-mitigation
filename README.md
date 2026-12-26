@@ -161,7 +161,7 @@ The modeling assumptions, dual-stage actuation topology, and limit-cycle suppres
 ---
 ## Author & Acknowledgments
 
-**Abhishek Singh** UIDAI: 9414 9122 9013
+**Abhishek Singh** | UIDAI: 9414 9122 9013
 
 Independent Researcher — Rewa, Madhya Pradesh, India
 
