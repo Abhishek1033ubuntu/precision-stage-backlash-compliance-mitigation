@@ -4,7 +4,8 @@
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](requirements.txt)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--6913--096X-A6CE39.svg)](https://orcid.org/0009-0004-6913-096X)
 [![In-Silico PoC](https://img.shields.io/badge/Status-In--Silico%20PoC-orange.svg)](#)
-[![AI Collaboration](https://img.shields.io/badge/Collaboration-Google%20Gemini-4285F4.svg)](#acknowledgments)
+[![AI Collaboration](https://img.shields.io/badge/Collaboration-Google%20Gemini-4285F4.svg)](#acknowledgments) 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Abhishek1033ubuntu/precision-stage-backlash-compliance-mitigation/blob/main/notebooks/precision_stage_simulation.ipynb)  
 
 An end-to-end multiphysics and control-loop proof-of-concept investigating **non-linear backlash dead-zones**, **structural compliance coupling**, **balanced brownfield retrofit materials**, **mesh reduction**, and **predictive precision-decay diagnostics (`project-nest`)** in rapid point-to-point (PTP) multi-axis precision stages.
 
